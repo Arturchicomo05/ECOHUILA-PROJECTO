@@ -1,0 +1,193 @@
+<!doctype html>
+<!-- ECOHUÍLA | Documento HTML: EcoHuíla | Aprender, cuidar, transformar. Estrutura semântica e conteúdo da página. -->
+<html lang="pt-AO">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#123b2b">
+        <meta name="description"
+            content="EcoHuíla — plataforma educativa interactiva sobre resíduos, água e práticas sustentáveis no Lubango, Huíla.">
+
+        <title>EcoHuíla | Aprender, cuidar, transformar</title>
+
+        <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/components.css">
+
+        <script src="js/main.js" defer></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+        <!-- Cabeçalho global: marca e navegação principal partilhadas. -->
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html"
+                    aria-label="EcoHuíla — página inicial">
+                    <img src="assets/logo.svg" alt width="42" height="42">
+                    <span class="brand-text">
+                        ECO<span>HUÍLA</span>
+                        <small>APRENDER · CUIDAR · TRANSFORMAR</small>
+                    </span>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <nav class="main-nav" id="mainNav"
+                    aria-label="Navegação principal">
+                    <a href="index.html">Início</a>
+                    <a href="aprender.html">Aprender</a>
+                    <a href="residuos.html">Resíduos</a>
+                    <a href="agua.html">Água</a>
+                    <a href="desafio.html">Desafio</a>
+                    <a href="multimedia.html">Multimédia</a>
+                    <a href="sobre.html">Sobre</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Conteúdo principal: secções específicas desta página. -->
+        <main id="conteudo">
+
+            <section class="hero">
+                <div class="container hero__inner">
+                    <div class="hero__copy">
+                        <span class="eyebrow">Educação ambiental · Lubango,
+                            Huíla</span>
+                        <h1 class="hero__title">Um futuro mais verde <em>começa
+                                contigo.</em></h1>
+                        <p class="hero__lead">
+                            Aprende a reduzir resíduos, poupar água e adoptar
+                            hábitos sustentáveis.
+                            Explora, experimenta e transforma conhecimento em
+                            acção.
+                        </p>
+
+                        <div class="hero__actions">
+                            <a class="btn btn--primary"
+                                href="aprender.html">Começar a aprender →</a>
+                            <a class="btn btn--ghost"
+                                href="desafio.html">Experimentar o desafio</a>
+                        </div>
+
+                        <div class="hero__stats"
+                            aria-label="Números da plataforma">
+                            <div><strong>03</strong><span>temas
+                                    educativos</span></div>
+                            <div><strong>05</strong><span>perguntas no
+                                    desafio</span></div>
+                            <div><strong>07</strong><span>secções de navegação</span></div>
+                        </div>
+                    </div>
+
+                    <div class="hero__art">
+                        <img src="assets/images/eco-hero.jpg"
+                            alt="Ilustração de mãos a proteger uma planta, com montanhas e folhas ao fundo.">
+                        <div class="hero__note">
+                            <span class="hero__note-icon"
+                                aria-hidden="true">✦</span>
+                            <span>
+                                <strong>Pequenas escolhas</strong>
+                                <small>podem gerar grandes mudanças.</small>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section--light"
+                aria-labelledby="temasTitle">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">O que vais aprender</span>
+                        <h2 class="section-title" id="temasTitle">Três temas, um
+                            objectivo comum.</h2>
+                        <p class="section-lead">
+                            Cada tema tem uma página própria com conteúdo e uma
+                            interacção real.
+                        </p>
+                    </div>
+
+                    <div class="grid-3">
+                        <article class="card card--media">
+                            <div class="card--media__image">
+                                <img src="assets/images/recycling-guide.jpg"
+                                    alt="Recipientes coloridos para separação de resíduos, num ambiente limpo.">
+                            </div>
+                            <div class="card--media__body">
+                                <span class="card__kicker">RESÍDUOS</span>
+                                <h3>Reduzir e reutilizar</h3>
+                                <p>Aprende a diminuir a produção de lixo e a
+                                    separar resíduos com um jogo
+                                    interactivo.</p>
+                                <a class="card__link"
+                                    href="residuos.html">Explorar tema →</a>
+                            </div>
+                        </article>
+
+                        <article class="card card--media">
+                            <div class="card--media__image">
+                                <img src="assets/images/tema-agua.jpg"
+                                    alt="Gotas de água a cair sobre folhas verdes.">
+                            </div>
+                            <div class="card--media__body">
+                                <span class="card__kicker">ÁGUA</span>
+                                <h3>Cada gota conta</h3>
+                                <p>Descobre práticas para evitar desperdícios e
+                                    assume um compromisso para esta semana.</p>
+                                <a class="card__link" href="agua.html">Explorar
+                                    tema →</a>
+                            </div>
+                        </article>
+
+                        <article class="card card--media">
+                            <div class="card--media__image">
+                                <img src="assets/images/tema-energia.jpg"
+                                    alt="Painéis solares sob luz do sol, representando energia renovável.">
+                            </div>
+                            <div class="card--media__body">
+                                <span class="card__kicker">CONSUMO CONSCIENTE</span>
+                                <h3>Consumo consciente</h3>
+                                <p>Descobre como utilizar energia e recursos de forma responsável,
+                                    evitando desperdícios no quotidiano.</p>
+                                <a class="card__link" href="aprender.html">Ver
+                                    boas práticas →</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section--white">
+                <div class="container">
+                    <div class="cta-banner">
+                        <h2>Pronto para testar o que aprendeste?</h2>
+                        <p>Responde a cinco perguntas e acompanha a tua
+                            pontuação em tempo real.</p>
+                        <a class="btn btn--light" href="desafio.html">Ir para o
+                            desafio →</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Rodapé global: assinatura e enquadramento académico. -->
+        <footer class="site-footer">
+            <a class="brand footer-brand" href="index.html">
+                <img src="assets/logo.svg" alt width="34" height="34">
+                <span class="brand-text">ECO<span>HUÍLA</span></span>
+            </a>
+            <p>Um futuro mais verde começa com pequenas atitudes.</p>
+            <small>Projecto académico de Multimédia · UMN / IPH · <span
+                    id="year">2026</span>/2027</small>
+        </footer>
+    </body>
+</html>

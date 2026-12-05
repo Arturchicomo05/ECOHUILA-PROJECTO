@@ -1,0 +1,141 @@
+<!doctype html>
+<!-- ECOHUÍLA | Documento HTML: Água | EcoHuíla. Estrutura semântica e conteúdo da página. -->
+<html lang="pt-AO">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#123b2b">
+        <meta name="description"
+            content="Conservação da água e compromisso ambiental no EcoHuíla.">
+        <title>Água | EcoHuíla</title>
+        <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/components.css">
+        <script src="js/main.js" defer></script>
+        <script src="js/pledge.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+        <!-- Cabeçalho global: marca e navegação principal partilhadas. -->
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html"
+                    aria-label="EcoHuíla — página inicial">
+                    <img src="assets/logo.svg" alt width="42" height="42">
+                    <span
+                        class="brand-text">ECO<span>HUÍLA</span><small>APRENDER
+                            · CUIDAR · TRANSFORMAR</small></span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav class="main-nav" id="mainNav"
+                    aria-label="Navegação principal">
+                    <a href="index.html">Início</a>
+                    <a href="aprender.html">Aprender</a>
+                    <a href="residuos.html">Resíduos</a>
+                    <a href="agua.html">Água</a>
+                    <a href="desafio.html">Desafio</a>
+                    <a href="multimedia.html">Multimédia</a>
+                    <a href="sobre.html">Sobre</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Conteúdo principal: secções específicas desta página. -->
+        <main id="conteudo">
+            <section class="page-hero">
+                <div class="container">
+                    <span class="eyebrow">03 / Água e Responsabilidade</span>
+                    <h1 class="page-hero__title">Preservar hoje. Valorizar
+                        amanhã.</h1>
+                    <p class="page-hero__lead">A água é essencial à vida.
+                        Pequenas decisões quotidianas podem ajudar a evitar
+                        desperdícios.</p>
+                </div>
+            </section>
+
+            <section class="section section--white">
+                <div class="container">
+                    <div class="grid-2">
+                        <div>
+                            <h2 class="section-title">Boas práticas diárias</h2>
+                            <ul class="check-list" style="margin-bottom: 30px;">
+                                <li>Fecha a torneira quando não estiver a ser
+                                    utilizada.</li>
+                                <li>Comunica fugas de água às entidades
+                                    responsáveis.</li>
+                                <li>Reutiliza água apenas quando for seguro e
+                                    adequado.</li>
+                                <li>Evita deitar resíduos em valas, rios e
+                                    linhas de água.</li>
+                            </ul>
+
+                            <div class="pledge-card">
+                                <div style="margin-bottom: 15px;">
+                                    <span class="card__kicker">O MEU
+                                        COMPROMISSO</span>
+                                    <h3>Que atitude vais praticar esta
+                                        semana?</h3>
+                                </div>
+                                <div class="field">
+                                    <label for="pledgeSelect">Escolhe uma
+                                        acção</label>
+                                    <select id="pledgeSelect">
+                                        <option value>Seleccionar
+                                            compromisso...</option>
+                                        <option
+                                            value="Vou fechar a torneira quando não precisar.">Fechar
+                                            a torneira quando não
+                                            precisar.</option>
+                                        <option
+                                            value="Vou evitar produtos descartáveis.">Evitar
+                                            produtos descartáveis.</option>
+                                        <option
+                                            value="Vou separar os resíduos.">Separar
+                                            os resíduos de acordo com as
+                                            orientações.</option>
+                                        <option
+                                            value="Vou sensibilizar alguém.">Sensibilizar
+                                            alguém para cuidar do
+                                            ambiente.</option>
+                                    </select>
+                                </div>
+                                <div class="pledge-actions"
+                                    style="display: flex; gap: 10px;">
+                                    <button type="button" id="savePledge"
+                                        class="btn btn--primary">Assumir
+                                        compromisso</button>
+                                    <button type="button" id="clearPledge"
+                                        class="btn btn--ghost">Limpar</button>
+                                </div>
+                                <p id="pledgeFeedback" class="feedback"
+                                    role="status" aria-live="polite"></p>
+                            </div>
+                        </div>
+
+                        <div class="water-art-wrap">
+                            <img src="assets/water.jpeg"
+                                alt="Ilustração de uma gota de água azul sobre folhas verdes.">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Rodapé global: assinatura e enquadramento académico. -->
+        <footer class="site-footer">
+            <a class="brand footer-brand" href="index.html">
+                <img src="assets/logo.svg" alt width="34" height="34">
+                <span class="brand-text">ECO<span>HUÍLA</span></span>
+            </a>
+            <p>Um futuro mais verde começa com pequenas atitudes.</p>
+            <small>Projecto académico de Multimédia · UMN / IPH · <span
+                    id="year">2026</span>/2027</small>
+        </footer>
+    </body>
+</html>

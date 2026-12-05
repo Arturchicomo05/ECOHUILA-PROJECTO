@@ -1,0 +1,223 @@
+<!doctype html>
+<!-- ECOHUÍLA | Documento HTML: Aprender | EcoHuíla. Estrutura semântica e conteúdo da página. -->
+<html lang="pt-AO">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#123b2b">
+        <meta name="description"
+            content="Temas de educação ambiental do EcoHuíla: resíduos, água, energia e consumo consciente.">
+        <title>Aprender | EcoHuíla</title>
+
+        <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/components.css">
+
+        <script src="js/main.js" defer></script>
+        <script src="js/search.js" defer></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+        <!-- Cabeçalho global: marca e navegação principal partilhadas. -->
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html"
+                    aria-label="EcoHuíla — página inicial">
+                    <img src="assets/logo.svg" alt width="42" height="42">
+                    <span class="brand-text">
+                        ECO<span>HUÍLA</span>
+                        <small>APRENDER · CUIDAR · TRANSFORMAR</small>
+                    </span>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <nav class="main-nav" id="mainNav"
+                    aria-label="Navegação principal">
+                    <a href="index.html">Início</a>
+                    <a href="aprender.html">Aprender</a>
+                    <a href="residuos.html">Resíduos</a>
+                    <a href="agua.html">Água</a>
+                    <a href="desafio.html">Desafio</a>
+                    <a href="multimedia.html">Multimédia</a>
+                    <a href="sobre.html">Sobre</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Conteúdo principal: secções específicas desta página. -->
+        <main id="conteudo">
+
+            <section class="page-hero">
+                <div class="container">
+                    <span class="eyebrow">01 / Aprender</span>
+                    <h1 class="page-hero__title">Conhecimento que se transforma
+                        em atitude.</h1>
+                    <p class="page-hero__lead">
+                        Explora os temas ambientais do EcoHuíla. Usa a pesquisa
+                        para encontrar
+                        rapidamente o que procuras — o filtro actualiza em tempo
+                        real.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section section--light">
+                <div class="container">
+
+                    <div class="search-box">
+                        <label class="field">
+                            <span>Pesquisar temas</span>
+                            <input type="search"
+                                id="topicSearch"
+                                placeholder="Ex.: água, resíduos, energia..."
+                                autocomplete="off"
+                                aria-describedby="searchStatus">
+                        </label>
+                        <button type="button" id="clearSearch"
+                            class="btn btn--ghost" hidden>
+                            Limpar
+                        </button>
+                    </div>
+
+                    <p id="searchStatus" class="search-status"
+                        aria-live="polite">
+                        3 temas disponíveis.
+                    </p>
+
+                    <div class="grid-3" id="topicGrid">
+
+                        <article class="card card--media topic-card"
+                            data-topic="resíduos lixo reciclagem reduzir reutilizar compostagem separação">
+                            <div class="card--media__image">
+                                <img src="assets/images/recycling-guide.jpg"
+                                    alt="Recipientes coloridos para separação de resíduos.">
+                            </div>
+                            <div class="card--media__body">
+                                <span class="card__kicker">Resíduos</span>
+                                <h3>Reduzir e reutilizar</h3>
+                                <p>Diminui a produção de lixo, reaproveita
+                                    materiais e compreende a separação de
+                                    resíduos.</p>
+                                <a class="card__link"
+                                    href="residuos.html">Explorar tema →</a>
+                            </div>
+                        </article>
+
+                        <article class="card card--media topic-card"
+                            data-topic="água conservação poupar torneira saneamento recurso gota">
+                            <div class="card--media__image">
+                                <img src="assets/images/tema-agua.jpg"
+                                    alt="Gotas de água a cair sobre folhas verdes.">
+                            </div>
+                            <div class="card--media__body">
+                                <span class="card__kicker">Água</span>
+                                <h3>Cada gota conta</h3>
+                                <p>Descobre práticas para evitar desperdícios em
+                                    casa, na escola e na comunidade.</p>
+                                <a class="card__link" href="agua.html">Explorar
+                                    tema →</a>
+                            </div>
+                        </article>
+
+                        <article class="card card--media topic-card"
+                            data-topic="energia consumo responsável sustentabilidade recursos ambiente sol">
+                            <div class="card--media__image">
+                                <img src="assets/images/tema-energia.jpg"
+                                    alt="Painéis solares sob luz do sol.">
+                            </div>
+                            <div class="card--media__body">
+                                <span class="card__kicker">Energia</span>
+                                <h3>Consumir com consciência</h3>
+                                <p>Reflecte sobre o uso responsável da energia e
+                                    escolhas com menor impacto.</p>
+                                <a class="card__link" href="desafio.html">Ver
+                                    boas práticas →</a>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <p id="noResults" class="empty-state" hidden>
+                        Não encontrámos temas correspondentes. Experimenta
+                        outras palavras.
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- Galeria educativa: utiliza cartazes originais fornecidos pela equipa. -->
+            <section class="section section--white"
+                aria-labelledby="galleryTitle">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">Aprender também é observar</span>
+                        <h2 class="section-title" id="galleryTitle">Mensagens
+                            visuais para o dia-a-dia.</h2>
+                        <p class="section-lead">Consulta os materiais gráficos
+                            do EcoHuíla. Cada cartaz resume uma ideia que podes
+                            aplicar na escola, em casa e na comunidade.</p>
+                    </div>
+                    <div class="education-gallery">
+                        <figure class="education-art"><img
+                                src="assets/images/otimizadas/Prancheta 1.webp"
+                                alt="Cartaz educativo EcoHuíla sobre os diferentes tipos de resíduos."><figcaption><strong>Conhecer
+                                    os resíduos</strong><span>Identifica os
+                                    diferentes tipos antes de os
+                                    separar.</span></figcaption></figure>
+                        <figure class="education-art"><img
+                                src="assets/images/otimizadas/Prancheta 11.webp"
+                                alt="Cartaz ilustrado com exemplos de separação de papel, plástico e vidro."><figcaption><strong>Separar
+                                    correctamente</strong><span>Aprende a
+                                    reconhecer materiais que podem ter
+                                    encaminhamentos
+                                    diferentes.</span></figcaption></figure>
+                        <figure class="education-art"><img
+                                src="assets/images/otimizadas/Prancheta 2.webp"
+                                alt="Cartaz EcoHuíla que incentiva a utilização correcta dos recipientes de resíduos."><figcaption><strong>Dar
+                                    destino correcto</strong><span>Evita deixar
+                                    resíduos no espaço
+                                    público.</span></figcaption></figure>
+                        <figure class="education-art"><img
+                                src="assets/images/otimizadas/Prancheta 12.webp"
+                                alt="Cartaz EcoHuíla com mensagem sobre natureza e crescimento sustentável."><figcaption><strong>Cuidar
+                                    do futuro</strong><span>Pequenas atitudes
+                                    ajudam a proteger o
+                                    ambiente.</span></figcaption></figure>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section--white">
+                <div class="container">
+                    <div class="cta-banner">
+                        <h2>Já exploraste os temas?</h2>
+                        <p>Testa o que aprendeste com um pequeno questionário de
+                            cinco perguntas.</p>
+                        <a class="btn btn--light" href="desafio.html">Ir para o
+                            desafio →</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Rodapé global: assinatura e enquadramento académico. -->
+        <footer class="site-footer">
+            <a class="brand footer-brand" href="index.html">
+                <img src="assets/logo.svg" alt width="34" height="34">
+                <span class="brand-text">ECO<span>HUÍLA</span></span>
+            </a>
+            <p>Um futuro mais verde começa com pequenas atitudes.</p>
+            <small>Projecto académico de Multimédia · UMN / IPH · <span
+                    id="year">2026</span>/2027</small>
+        </footer>
+    </body>
+</html>

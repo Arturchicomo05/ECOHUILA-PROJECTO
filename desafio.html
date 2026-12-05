@@ -1,0 +1,124 @@
+<!doctype html>
+<!-- ECOHUÍLA | Documento HTML: Desafio | EcoHuíla. Estrutura semântica e conteúdo da página. -->
+<html lang="pt-AO">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#123b2b">
+        <meta name="description"
+            content="Desafio interactivo do EcoHuíla: cinco perguntas sobre resíduos, água e energia.">
+        <title>Desafio | EcoHuíla</title>
+
+        <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/components.css">
+
+        <script src="js/main.js" defer></script>
+        <script src="js/quiz.js" defer></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+        <!-- Cabeçalho global: marca e navegação principal partilhadas. -->
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html"
+                    aria-label="EcoHuíla — página inicial">
+                    <img src="assets/logo.svg" alt width="42" height="42">
+                    <span class="brand-text">
+                        ECO<span>HUÍLA</span>
+                        <small>APRENDER · CUIDAR · TRANSFORMAR</small>
+                    </span>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <nav class="main-nav" id="mainNav"
+                    aria-label="Navegação principal">
+                    <a href="index.html">Início</a>
+                    <a href="aprender.html">Aprender</a>
+                    <a href="residuos.html">Resíduos</a>
+                    <a href="agua.html">Água</a>
+                    <a href="desafio.html">Desafio</a>
+                    <a href="multimedia.html">Multimédia</a>
+                    <a href="sobre.html">Sobre</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Conteúdo principal: secções específicas desta página. -->
+        <main id="conteudo">
+
+            <section class="page-hero">
+                <div class="container">
+                    <span class="eyebrow">02 / Desafio interactivo</span>
+                    <h1 class="page-hero__title">Testa o que aprendeste.</h1>
+                    <p class="page-hero__lead">
+                        Cinco perguntas sobre resíduos, água e energia. Escolhe
+                        uma resposta
+                        para ver o feedback imediato e acompanha a tua
+                        pontuação.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section section--light">
+                <div class="container">
+                    <div class="quiz" id="quiz">
+
+                        <div class="quiz__top">
+                            <span id="quizCount">Pergunta 1 de 5</span>
+                            <span class="quiz__score">Pontuação: <strong
+                                    id="quizScore">0</strong></span>
+                        </div>
+
+                        <div class="quiz__progress" role="progressbar"
+                            aria-label="Progresso do questionário"
+                            aria-valuemin="0" aria-valuemax="5"
+                            aria-valuenow="0"
+                            id="quizProgress">
+                            <span id="quizProgressFill"></span>
+                        </div>
+
+                        <h2 class="quiz__question"
+                            id="quizQuestion">Qual destas atitudes ajuda a reduzir o desperdício de água?</h2>
+
+                        <div class="quiz__answers" id="quizAnswers"></div>
+                        <noscript><p class="feedback is-error">Este questionário necessita de JavaScript activo no navegador.</p></noscript>
+
+                        <p class="feedback" id="quizFeedback" role="status"
+                            aria-live="polite">
+                            Escolhe uma resposta.
+                        </p>
+
+                        <button type="button" class="btn btn--primary"
+                            id="quizNext" disabled>
+                            Próxima pergunta →
+                        </button>
+
+                        <div class="quiz__result" id="quizResult" hidden></div>
+
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Rodapé global: assinatura e enquadramento académico. -->
+        <footer class="site-footer">
+            <a class="brand footer-brand" href="index.html">
+                <img src="assets/logo.svg" alt width="34" height="34">
+                <span class="brand-text">ECO<span>HUÍLA</span></span>
+            </a>
+            <p>Um futuro mais verde começa com pequenas atitudes.</p>
+            <small>Projecto académico de Multimédia · UMN / IPH · <span
+                    id="year">2026</span>/2027</small>
+        </footer>
+    </body>
+</html>

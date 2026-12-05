@@ -1,0 +1,204 @@
+<!doctype html>
+<!-- ECOHUÍLA | Documento HTML: Resíduos | EcoHuíla. Estrutura semântica e conteúdo da página. -->
+<html lang="pt-AO">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#123b2b">
+        <meta name="description"
+            content="Jogo interactivo de classificação de resíduos do EcoHuíla.">
+        <title>Resíduos | EcoHuíla</title>
+
+        <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/components.css">
+
+        <script src="js/main.js" defer></script>
+        <script src="js/waste-game.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+        <!-- Cabeçalho global: marca e navegação principal partilhadas. -->
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html"
+                    aria-label="EcoHuíla — página inicial">
+                    <img src="assets/logo.svg" alt width="42" height="42">
+                    <span
+                        class="brand-text">ECO<span>HUÍLA</span><small>APRENDER
+                            · CUIDAR · TRANSFORMAR</small></span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav class="main-nav" id="mainNav"
+                    aria-label="Navegação principal">
+                    <a href="index.html">Início</a>
+                    <a href="aprender.html">Aprender</a>
+                    <a href="residuos.html">Resíduos</a>
+                    <a href="agua.html">Água</a>
+                    <a href="desafio.html">Desafio</a>
+                    <a href="multimedia.html">Multimédia</a>
+                    <a href="sobre.html">Sobre</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Conteúdo principal: secções específicas desta página. -->
+        <main id="conteudo">
+            <!-- Hero Secundário -->
+            <section class="page-hero">
+                <div class="container text-center">
+                    <span class="eyebrow">02 / Aprender Fazendo</span>
+                    <h1 class="page-hero__title">Onde colocarias este
+                        resíduo?</h1>
+                    <p class="page-hero__lead" style="margin-inline: auto;">
+                        Pratica a separação correcta. Analisa o objecto e
+                        escolhe o caixote adequado.
+                        O sistema dar-te-á feedback imediato com uma explicação.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Apoio visual ao jogo: cartazes fornecidos pela equipa. -->
+            <section class="section section--white"
+                aria-labelledby="sortingGuideTitle">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">Antes de jogar</span>
+                        <h2 class="section-title"
+                            id="sortingGuideTitle">Observa, identifica e
+                            separa.</h2>
+                        <p class="section-lead">Usa estes materiais como apoio
+                            visual. Depois, testa a tua compreensão no jogo
+                            interactivo abaixo.</p>
+                    </div>
+                    <div class="sorting-guide-grid">
+                        <figure class="sorting-guide-card"><img
+                                src="assets/images/otimizadas/Prancheta 11.webp"
+                                alt="Guia ilustrado para distinguir papel, plástico e vidro."><figcaption><strong>Reconhece
+                                    o material</strong><span>Observa de que é
+                                    feito o
+                                    objecto.</span></figcaption></figure>
+                        <figure class="sorting-guide-card"><img
+                                src="assets/images/otimizadas/Prancheta 7.webp"
+                                alt="Cartaz de sensibilização contra o abandono de lixo no ambiente."><figcaption><strong>Não
+                                    abandones resíduos</strong><span>Utiliza os
+                                    pontos de deposição
+                                    adequados.</span></figcaption></figure>
+                        <figure class="sorting-guide-card"><img
+                                src="assets/images/otimizadas/Prancheta 3.webp"
+                                alt="Cartaz EcoHuíla com mensagem para colocar o lixo no lugar certo."><figcaption><strong>Protege
+                                    os espaços comuns</strong><span>Uma
+                                    comunidade limpa depende de
+                                    todos.</span></figcaption></figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Área do Jogo -->
+            <section class="section section--light" style="padding-top: 20px;">
+                <div class="container">
+
+                    <div class="game-card">
+                        <!-- Cabeçalho do Jogo -->
+                        <div class="game-header">
+                            <span class="game-badge">Jogo de
+                                Classificação</span>
+                            <span class="game-progress-text"
+                                id="sortProgress">Pergunta 1 de 5</span>
+                        </div>
+
+                        <!-- Barra de Progresso -->
+                        <div class="progress-bar" role="progressbar"
+                            aria-label="Progresso" aria-valuemin="0"
+                            aria-valuemax="5" aria-valuenow="0"
+                            id="sortProgressBar">
+                            <div class="progress-fill"
+                                id="sortProgressFill"></div>
+                        </div>
+
+                        <!-- Objeto a classificar -->
+                        <div class="game-object-display">
+                            <div class="game-object-icon" id="wasteEmoji"
+                                aria-hidden="true">🍌</div>
+                            <div class="game-object-info">
+                                <span class="card__kicker"
+                                    style="color: var(--verde-600);">RESÍDUO
+                                    SELECCIONADO</span>
+                                <h2 id="wasteName">Casca de banana</h2>
+                                <p id="wasteDescription">Resto de alimento
+                                    produzido numa cozinha.</p>
+                            </div>
+                        </div>
+
+                        <!-- Opções de Caixotes -->
+                        <div class="game-options" id="sortOptions">
+                            <button type="button" class="option-btn"
+                                data-bin="organico">
+                                <span class="option-icon">🌱</span>
+                                <span class="option-label">Orgânico</span>
+                            </button>
+                            <button type="button" class="option-btn"
+                                data-bin="reciclavel">
+                                <span class="option-icon">📦</span>
+                                <span class="option-label">Reciclável</span>
+                            </button>
+                            <button type="button" class="option-btn"
+                                data-bin="indiferenciado">
+                                <span class="option-icon">🗑️</span>
+                                <span class="option-label">Indiferenciado</span>
+                            </button>
+                        </div>
+
+                        <!-- Feedback -->
+                        <div class="game-feedback-wrap">
+                            <p class="feedback" id="sortFeedback" role="status"
+                                aria-live="polite">Selecciona um caixote para
+                                começar.</p>
+                        </div>
+
+                        <!-- Rodapé do Jogo (Pontuação e Botão) -->
+                        <div class="game-footer">
+                            <div class="score-display">
+                                <span>Pontuação:</span>
+                                <strong id="sortScore">0</strong>
+                            </div>
+                            <button type="button" id="nextWaste"
+                                class="btn btn--primary" disabled>
+                                Próximo resíduo →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Painel de Resultado Final -->
+                    <div id="sortResult" class="game-result-card" hidden></div>
+
+                    <!-- Nota Educativa -->
+                    <p class="disclaimer"
+                        style="text-align: center; max-width: 600px; margin: 24px auto 0; color: var(--muted); font-size: 12px;">
+                        Nota educativa: as categorias são ilustrativas. As
+                        regras reais de recolha devem ser confirmadas junto das
+                        entidades locais do Lubango.
+                    </p>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Rodapé global: assinatura e enquadramento académico. -->
+        <footer class="site-footer">
+            <a class="brand footer-brand" href="index.html">
+                <img src="assets/logo.svg" alt width="34" height="34">
+                <span class="brand-text">ECO<span>HUÍLA</span></span>
+            </a>
+            <p>Um futuro mais verde começa com pequenas atitudes.</p>
+            <small>Projecto académico de Multimédia · UMN / IPH · <span
+                    id="year">2026</span>/2027</small>
+        </footer>
+    </body>
+</html>

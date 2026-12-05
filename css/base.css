@@ -1,0 +1,286 @@
+/* =============================================================================
+   ECOHUÍLA — base.css
+   Fundação do sistema visual: variáveis, reset, tipografia, utilitários.
+   Este ficheiro é carregado em TODAS as páginas, antes dos outros CSS.
+   ============================================================================= */
+
+/* -----------------------------------------------------------------------------
+   1. DESIGN TOKENS (variáveis globais)
+   Alterar aqui reflecte-se em todo o site — como "styles" no Figma.
+   ----------------------------------------------------------------------------- */
+:root {
+  /* Cores — verdes principais */
+  --verde-950: #0a2318;
+  --verde-900: #123b2b;
+  --verde-800: #174b35;
+  --verde-700: #237a4b;
+  --verde-600: #29965a;
+  --verde-100: #e8f2e9;
+  --verde-50: #f4f8f3;
+
+  /* Cores — acentos temáticos */
+  --azul-700: #247fab;
+  --azul-100: #e5f2f8;
+  --laranja-600: #d98a37;
+  --laranja-100: #fff0dd;
+
+  /* Cores — neutros */
+  --ink: #1c2c25;
+  --muted: #66746b;
+  --line: #dfe7e0;
+  --white: #ffffff;
+  --fundo: #fafcf9;
+
+  /* Tipografia */
+  --font:
+    "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+
+  /* Sombras (profundidade tipo Figma) */
+  --shadow-sm: 0 2px 8px rgba(16, 47, 36, 0.06);
+  --shadow-md: 0 12px 32px rgba(16, 47, 36, 0.09);
+  --shadow-lg: 0 24px 60px rgba(16, 47, 36, 0.13);
+
+  /* Raios */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --max-width: 1180px;
+  --header-h: 76px;
+}
+
+/* -----------------------------------------------------------------------------
+   2. RESET MODERNO
+   ----------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 16px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg,
+video,
+audio {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+  color: var(--verde-950);
+}
+
+/* -----------------------------------------------------------------------------
+   3. ACESSIBILIDADE
+   ----------------------------------------------------------------------------- */
+
+/* Foco visível para teclado (obrigatório WCAG) */
+:focus-visible {
+  outline: 3px solid var(--laranja-600);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Link "saltar para conteúdo" — visível só ao tabular */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 999;
+  padding: 12px 18px;
+  border-radius: var(--radius-sm);
+  background: var(--verde-900);
+  color: var(--white);
+  font-weight: 700;
+  transition: top 0.2s;
+}
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Esconde visualmente mas mantém para leitores de ecrã */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Atributo [hidden] sempre respeitado */
+[hidden] {
+  display: none !important;
+}
+
+/* -----------------------------------------------------------------------------
+   4. UTILITÁRIOS
+   ----------------------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Eyebrow — etiqueta pequena acima dos títulos */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+  color: var(--verde-700);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.eyebrow::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--verde-600);
+  box-shadow: 0 0 0 5px var(--verde-100);
+}
+
+/* Títulos de secção padronizados */
+.section-title {
+  max-width: 720px;
+  margin-bottom: 14px;
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+}
+.section-lead {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* Respeita preferência de menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* Ajustes de acessibilidade e estabilidade visual — Marco 1 */
+:target { scroll-margin-top: calc(var(--header-h) + 18px); }
+::selection { background: var(--verde-100); color: var(--verde-950); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* Acabamento visual — interface editorial, consistente e leve */
+:root {
+  --verde-950: #102c22;
+  --verde-900: #173d2e;
+  --verde-800: #20563d;
+  --verde-700: #2d7650;
+  --verde-600: #3b8b60;
+  --verde-100: #eaf1e9;
+  --verde-50: #f6f8f4;
+  --ink: #24332b;
+  --muted: #68766d;
+  --line: #e3e9e2;
+  --fundo: #f7f9f6;
+  --shadow-sm: 0 1px 3px rgba(22, 48, 35, .05), 0 5px 16px rgba(22,48,35,.035);
+  --shadow-md: 0 12px 30px rgba(22,48,35,.08);
+  --shadow-lg: 0 22px 55px rgba(22,48,35,.12);
+  --radius-sm: 9px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+}
+body { background: #fff; letter-spacing: -.006em; }
+::selection { background: #dcebdd; color: #173d2e; }
+
+/* ECOHUÍLA — camada de acabamento visual (Marco 1)
+   Tokens discretos e consistentes para uma interface editorial e funcional. */
+:root {
+  --verde-950: #102b20;
+  --verde-900: #173d2d;
+  --verde-800: #24583e;
+  --verde-700: #34734d;
+  --verde-600: #4d8b61;
+  --verde-100: #eaf1e8;
+  --verde-50: #f6f8f4;
+  --ink: #202b24;
+  --muted: #68736b;
+  --line: #e3e8e1;
+  --fundo: #fbfcf9;
+  --shadow-sm: 0 2px 7px rgba(20, 45, 31, .045);
+  --shadow-md: 0 12px 28px rgba(20, 45, 31, .075);
+  --radius-sm: 8px;
+  --radius-md: 13px;
+  --radius-lg: 20px;
+}
+body { background: #fff; color: var(--ink); }
+::selection { background: #dceadd; color: #173d2d; }

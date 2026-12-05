@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Mapa de navegação EcoHuíla — diagrama vectorial editável para apresentação. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">Mapa de navegação EcoHuíla — Marco 1</title><desc id="desc">Página inicial ligada a Aprender, Desafio, Multimédia e Sobre. Aprender liga a Resíduos, Água e Consumo consciente. Resíduos liga ao jogo e feedback; Água liga ao compromisso; Desafio liga ao resultado.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4d8063"/></marker><style>
+.title{font:700 34px Arial,sans-serif;fill:#123b2b}.sub{font:16px Arial,sans-serif;fill:#64756b}.node{fill:#fff;stroke:#b8d0bf;stroke-width:2;rx:18}.main{fill:#123b2b;stroke:#123b2b}.maintext{fill:#fff}.label{font:700 18px Arial,sans-serif;fill:#174b35;text-anchor:middle}.small{font:14px Arial,sans-serif;fill:#5e7064;text-anchor:middle}.line{fill:none;stroke:#4d8063;stroke-width:2.6;marker-end:url(#arrow)}.light{fill:#eaf3eb;stroke:#b8d0bf;stroke-width:2;rx:16}
+</style></defs>
+<rect width="1400" height="900" fill="#f7faf6"/>
+<text x="70" y="70" class="title">EcoHuíla · Mapa de Navegação</text><text x="70" y="102" class="sub">Marco 1 · Estrutura de páginas, caminhos e interacções principais</text>
+<!-- Ligações principais -->
+<path class="line" d="M700 205 V255 H300 V310"/><path class="line" d="M700 205 V310"/><path class="line" d="M700 205 V255 H1100 V310"/><path class="line" d="M700 205 V255 H1270 V310"/>
+<path class="line" d="M300 390 V455 H170 V520"/><path class="line" d="M300 390 V455 H430 V520"/><path class="line" d="M300 390 V455 H690 V520"/>
+<path class="line" d="M170 600 V675"/><path class="line" d="M430 600 V675"/><path class="line" d="M690 600 V675"/><path class="line" d="M950 390 V520"/><path class="line" d="M1100 390 V520"/><path class="line" d="M1270 390 V520"/>
+<!-- Nós -->
+<rect x="565" y="130" width="270" height="75" class="main" rx="20"/><text x="700" y="176" class="label maintext">INÍCIO</text>
+<rect x="190" y="310" width="220" height="80" class="node"/><text x="300" y="357" class="label">APRENDER</text>
+<rect x="590" y="310" width="220" height="80" class="node"/><text x="700" y="357" class="label">DESAFIO</text>
+<rect x="990" y="310" width="220" height="80" class="node"/><text x="1100" y="357" class="label">MULTIMÉDIA</text>
+<rect x="1170" y="310" width="200" height="80" class="node"/><text x="1270" y="357" class="label">SOBRE</text>
+<rect x="70" y="520" width="200" height="80" class="light"/><text x="170" y="567" class="label">RESÍDUOS</text>
+<rect x="330" y="520" width="200" height="80" class="light"/><text x="430" y="567" class="label">ÁGUA</text>
+<rect x="590" y="520" width="200" height="80" class="light"/><text x="690" y="555" class="label">CONSUMO</text><text x="690" y="578" class="small">consciente</text>
+<rect x="70" y="675" width="200" height="90" class="node"/><text x="170" y="711" class="label">JOGO</text><text x="170" y="737" class="small">classificação</text>
+<rect x="330" y="675" width="200" height="90" class="node"/><text x="430" y="711" class="label">COMPROMISSO</text><text x="430" y="737" class="small">confirmação local</text>
+<rect x="590" y="675" width="200" height="90" class="node"/><text x="690" y="711" class="label">QUESTIONÁRIO</text><text x="690" y="737" class="small">5 perguntas</text>
+<rect x="850" y="520" width="200" height="80" class="light"/><text x="950" y="555" class="label">GALERIA</text><text x="950" y="578" class="small">cartazes da equipa</text>
+<rect x="1080" y="520" width="200" height="80" class="light"/><text x="1180" y="555" class="label">FEEDBACK</text><text x="1180" y="578" class="small">explicação e pontos</text>
+<rect x="850" y="675" width="200" height="90" class="main" rx="16"/><text x="950" y="711" class="label maintext">RESULTADO</text><text x="950" y="737" class="small" style="fill:#e8f2e9">repetir ou regressar</text>
+<path class="line" d="M700 600 V640 H950 V675"/><path class="line" d="M270 560 H300 V720 H330"/><path class="line" d="M270 560 H285 V640 H1180 V600"/>
+<text x="70" y="835" class="sub">Menu global presente em todas as páginas · navegação responsiva · foco no percurso educativo principal</text>
+</svg>

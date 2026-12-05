@@ -1,0 +1,225 @@
+<!doctype html>
+<!-- ECOHUÍLA | Documento HTML: Multimédia | EcoHuíla. Estrutura semântica e conteúdo da página. -->
+<html lang="pt-AO">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+      content="Biblioteca multimédia EcoHuíla: imagens, áudios e vídeos sobre ambiente e sustentabilidade na Huíla.">
+    <meta name="theme-color" content="#174b35">
+    <title>Multimédia | EcoHuíla</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/multimedia.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/multimedia.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"
+          aria-label="EcoHuíla — página inicial">
+          <img src="assets/logo.svg" alt width="42" height="42">
+          <span class="brand-text">ECO<span>HUÍLA</span><small>APRENDER · CUIDAR
+              · TRANSFORMAR</small></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button"
+          aria-label="Abrir menu" aria-expanded="false"
+          aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+          <a href="index.html">Início</a>
+          <a href="aprender.html">Aprender</a>
+          <a href="residuos.html">Resíduos</a>
+          <a href="agua.html">Água</a>
+          <a href="desafio.html">Desafio</a>
+          <a href="multimedia.html" aria-current="page">Multimédia</a>
+          <a href="sobre.html">Sobre</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="page-hero multimedia-hero">
+        <div class="container multimedia-hero__inner">
+          <div>
+            <span class="eyebrow">EcoHuíla · biblioteca digital</span>
+            <h1 class="page-hero__title">Centro Multimédia.</h1>
+            <p class="page-hero__lead">Um espaço para explorar conteúdos visuais
+              e sonoros sobre a Huíla, a conservação da natureza e as pequenas
+              acções que ajudam a proteger o ambiente.</p>
+            <div class="multimedia-hero__actions">
+              <a class="btn btn--primary" href="#biblioteca-imagens">Explorar
+                biblioteca <span aria-hidden="true">↓</span></a>
+              <span class="multimedia-hero__note">Imagens · Áudios ·
+                Vídeos</span>
+            </div>
+          </div>
+          <div class="multimedia-hero__visual" aria-hidden="true">
+            <img src="assets/images/otimizadas/Prancheta 9.webp" alt>
+            <span class="multimedia-hero__visual-tag">Conhecer para
+              preservar</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--white multimedia-section"
+        id="biblioteca-imagens" aria-labelledby="imagesTitle">
+        <div class="container">
+          <div class="section-head multimedia-section__head">
+            <div>
+              <span class="eyebrow">01 · Conteúdo visual</span>
+              <h2 class="section-title" id="imagesTitle">Biblioteca de
+                imagens</h2>
+              <p class="section-lead">Percorre as imagens no carrossel, filtra
+                por tema e abre cada fotografia para consultar os detalhes e
+                consultar a mensagem educativa de cada cartaz.</p>
+            </div>
+            <span class="media-count"><strong>10</strong> peças visuais
+              disponíveis</span>
+          </div>
+
+          <div class="media-filters" role="group"
+            aria-label="Filtrar imagens por categoria">
+            <button class="media-filter is-active" type="button"
+              data-filter="todos" aria-pressed="true">Todas</button>
+            <button class="media-filter" type="button" data-filter="identidade"
+              aria-pressed="false">Identidade</button>
+            <button class="media-filter" type="button" data-filter="residuos"
+              aria-pressed="false">Resíduos</button>
+            <button class="media-filter" type="button" data-filter="ambiente"
+              aria-pressed="false">Ambiente</button>
+            <button class="media-filter" type="button" data-filter="agua"
+              aria-pressed="false">Água e natureza</button>
+          </div>
+
+          <div class="image-carousel" id="imageCarousel"
+            aria-roledescription="carrossel"
+            aria-label="Carrossel de imagens ambientais">
+            <div class="image-carousel__stage">
+              <button class="carousel-arrow carousel-arrow--prev"
+                id="imagePrevious" type="button"
+                aria-label="Imagem anterior">‹</button>
+              <figure class="carousel-slide" id="carouselSlide">
+                <img id="carouselImage"
+                  src="assets/images/otimizadas/Prancheta 1.webp"
+                  alt="Cartaz educativo EcoHuíla sobre os tipos de resíduos"
+                  fetchpriority="high">
+                <figcaption class="carousel-caption">
+                  <span class="carousel-caption__category"
+                    id="carouselCategory">Huíla</span>
+                  <h3 id="carouselTitle">Tipos de resíduos</h3>
+                  <p id="carouselDescription">Uma perspectiva da cidade do
+                    Lubango e da paisagem que caracteriza a região.</p>
+                  <button class="btn btn--light" id="openImageDetails"
+                    type="button">Ver imagem e detalhes <span
+                      aria-hidden="true">↗</span></button>
+                </figcaption>
+              </figure>
+              <button class="carousel-arrow carousel-arrow--next" id="imageNext"
+                type="button"
+                aria-label="Imagem seguinte">›</button>
+            </div>
+            <div class="carousel-controls">
+              <div class="carousel-dots" id="carouselDots"
+                aria-label="Escolher imagem"></div>
+              <div class="carousel-tools">
+                <button class="carousel-tool" id="carouselPause" type="button"
+                  aria-pressed="false"><span
+                    aria-hidden="true">Ⅱ</span>
+                  Pausar</button>
+                <span class="carousel-counter" id="carouselCounter"
+                  aria-live="polite">01 / 05</span>
+              </div>
+            </div>
+            <p class="carousel-status visually-hidden" id="carouselStatus"
+              aria-live="polite"></p>
+          </div>
+          <p class="multimedia-tip"><strong>Dica:</strong> utiliza as setas do
+            carrossel ou os indicadores para mudar de imagem. O avanço
+            automático pode ser pausado a qualquer momento.</p>
+        </div>
+      </section>
+
+      <section class="section section--light multimedia-process"
+        aria-labelledby="processTitle">
+        <div class="container multimedia-process__grid">
+          <div>
+            <span class="eyebrow">Produção multimédia</span>
+            <h2 class="section-title" id="processTitle">Conteúdos preparados
+              para a Web.</h2>
+            <p>A galeria reúne os recursos gráficos entregues pela equipa. A
+              resolução corresponde à largura e à altura em píxeis; o formato
+              identifica a codificação do ficheiro. A compressão deve ser
+              avaliada com base nos ficheiros reais e em evidências
+              antes/depois, sem assumir que todos os PNG já estão
+              optimizados.</p>
+          </div>
+          <div class="process-points">
+            <article><span>01</span>
+              <div>
+                <h3>Resolução</h3>
+                <p>Quantidade de
+                  píxeis na largura e na altura da imagem.</p>
+              </div>
+            </article>
+            <article><span>02</span>
+              <div>
+                <h3>Formato</h3>
+                <p>A galeria inclui PNG
+                  e JPEG, conforme o formato dos ficheiros
+                  fornecidos.</p>
+              </div>
+            </article>
+            <article><span>03</span>
+              <div>
+                <h3>Compressão</h3>
+                <p>Redução do
+                  tamanho do ficheiro, mantendo uma qualidade visual
+                  adequada.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Janela de detalhe acessível: apresenta a peça seleccionada e a sua descrição. -->
+    <dialog class="media-dialog" id="imageDialog"
+      aria-labelledby="imageDialogTitle">
+      <div class="media-dialog__header">
+        <div><span class="eyebrow">Recurso visual EcoHuíla</span>
+          <h2 id="imageDialogTitle">Detalhes da imagem</h2>
+        </div>
+        <button class="media-dialog__close" id="closeImageDialog" type="button"
+          aria-label="Fechar">×</button>
+      </div>
+      <div class="media-dialog__body">
+        <p class="media-dialog__description" id="imageDialogDescription"></p>
+        <figure class="media-detail-figure"><img id="imageOriginal"
+            src="assets/images/otimizadas/Prancheta 1.webp"
+            alt="Peça gráfica seleccionada">
+          <figcaption id="imageOriginalMeta">Ficheiro do conjunto de imagens
+            fornecido
+            pela equipa.</figcaption>
+        </figure>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="index.html"><img src="assets/logo.svg"
+          alt width="34" height="34"><span
+          class="brand-text">ECO<span>HUÍLA</span></span></a>
+      <p>Um futuro mais verde começa com pequenas atitudes.</p>
+      <small>Projecto académico de Multimédia · UMN / IPH · <span
+          id="year">2026</span>/2027</small>
+    </footer>
+  </body>
+
+</html>
